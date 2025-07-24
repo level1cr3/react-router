@@ -1,0 +1,29 @@
+ we use functional component not the class component.
+ return value of this function is UI represented in a javascript or typescript friendly version of html called jsx or tsx.
+ jsx (javascript syntax extension) tsx (typescript syntax extension)
+
+ we can run javascript using curly braces and add dynamic expressions {1 + 2 + 3}
+
+ once component is defined it can be used in other parts of the UI. just like regular html element. By Convention Component starts with Capital letter.
+ in addition we can pass data in component from parent using 'props'.
+
+ every functional component has a props argument. that can accept external data.
+ a prop might be a primitive value like string or number. an object or even another react component. passing props is no different then passing arguments to the function.
+ we would often destructure the props.
+
+ What makes react so powerful is that when prop data changes the library knows. How to efficiently "Re-Render" each component. Using internal mechanism called virtual Dom.
+ and more recently the react fiber engine.
+
+ It is a magic that reconciles the react code with the real dom in the browser at run time.
+
+ components can pass the props from a parent to child but not vise-versa.
+ That means any state or data that changes is owned by one component and can only be used by it's children.
+ This creates a one way or unidirectional data flow that keeps the code modular and predictable.
+
+ In general we want to keep our component small and reuseable.
+ Some components could be fully enclosed and can be declared with self closing tag.
+ But other components might want to wrap other UI's like a card that has a body that might be custom html.
+
+ Any component can project it's inner html using {props.children}. any content defined inside the component tags will appear here.
+
+ A good react developer must be able to compose component in a way that is efficient and easy to understand for other developers
