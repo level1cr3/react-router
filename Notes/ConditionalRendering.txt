@@ -1,0 +1,2 @@
+When building a UI we would need to render that sometimes based on state or prop data. outside the jsx we could use if statements.
+but inside the jsx we cannot use if statements because { } it is a javascript expression. so we will use ternary operations. here.
