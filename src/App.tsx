@@ -2,21 +2,15 @@ import { useState } from "react";
 import reactLogo from "./assets/react.svg";
 import viteLogo from "/vite.svg";
 import "./App.css";
-import { LoadingButton } from "./Fundamental/ConditionalRendering/LoadingButton";
+import Loops from "./Fundamental/Loops";
 
 function App() {
   const [count, setCount] = useState(0);
-  const [isLoading, setIsLoading] = useState(false);
 
   return (
     <>
       <div>
-        <LoadingButton
-          isLoading={isLoading}
-          label="Press me!"
-          onClick={() => setIsLoading(!isLoading)}
-        />
-
+        <Loops />
         <a href="https://vite.dev" target="_blank">
           <img src={viteLogo} className="logo" alt="Vite logo" />
         </a>
