@@ -1,0 +1,24 @@
+button {
+  width: auto;
+  height: auto;
+  min-width: 6.5rem;
+}
+
+.loader {
+  margin: auto;
+  width: 1.25rem;
+  height: 1.25rem;
+  border: 4px solid #ce8484cc;
+  border-block-start: 4px solid #ffffffcc;
+  border-radius: 50%;
+  animation: spin 2s linear infinite;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
