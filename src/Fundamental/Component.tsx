@@ -3,7 +3,7 @@ type myProp = {
   icon: string;
 };
 
-const MyComponent = ({ firstName, icon }: myProp) => {
+const Component = ({ firstName, icon }: myProp) => {
   return (
     <>
       {1 + 2 + 3}
@@ -15,4 +15,4 @@ const MyComponent = ({ firstName, icon }: myProp) => {
   );
 };
 
-export default MyComponent;
+export default Component;
