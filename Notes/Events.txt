@@ -1,0 +1,25 @@
+> An event is a signal from the browser that some type of interaction has happened in your site.
+like : a click, mouse movement , key press and many others.
+
+> vanilla js : 
+      const button = document.querySelector("#btn");
+      button.addEventListener("click", (e) => console.log(e));
+
+      * we would typically grab an element from dom. 
+      * then attach even listener to it.
+      * to run a function whenever that event takes place. 
+      * this function is called event handler.
+      * when we log the event we can see in console that it is : PointerEvent  
+
+
+In react the idea is the same but it is declared in a more declarative way.
+> Instead of garbing element from the dom we can reference event on it directly      
+> when we log event in react we can see that it is : SyntheticBaseEvent
+> For the most part it works like a regular event in the browser. 
+> But it allows react to maintain consistent api across multiple browser or environments
+
+> ** In many case we would defined event handler as a named function inside the component.
+
+
+> In Js functions are first class objects. which means they can be passed around to other components.
+> In some cases we might define event handler and then pass it as a Prop to the child component. That allows the child to run the code that was defined in it's parent.

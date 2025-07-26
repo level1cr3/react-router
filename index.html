@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -8,6 +8,11 @@
   </head>
   <body>
     <div id="root"></div>
+    <button id="btn">click</button>
     <script type="module" src="/src/main.tsx"></script>
+    <script type="text/javascript">
+      const button = document.querySelector("#btn");
+      button.addEventListener("click", (e) => console.log(e));
+    </script>
   </body>
 </html>
