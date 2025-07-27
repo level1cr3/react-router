@@ -1,0 +1,16 @@
+State : data that changes throughout the life cycle of the app.
+
+> we use props to share data between components.
+
+But how do we actually modify that data ?
+
+> Props are immutable which means we can't change their value anywhere and expect react to update the UI.
+
+> For Data that changes React provides a hook called useState();
+> A hook is a function that can be called in the top level of your component. To use different features of the framework.
+> Only used at top level. (use it at the start of the component)
+> In case of useState() it will create a stateful value and anytime it changes it will re-render any component that depend on it. 
+> It takes default value as argument and returns two values in any array. It is common to destructure these values.
+ex: const [count, setCount] = useState(0);
+> first value is the one we would use in the UI.  (Reactive value)
+> second value being a function that we can use to render different value. (Change the value)
