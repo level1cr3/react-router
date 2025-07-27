@@ -1,10 +1,10 @@
 import "./App.css";
-import StateChallenge from "./Fundamental/State/StateChallenge";
+import Lifecycle from "./Fundamental/Lifecycle";
 
 function App() {
   return (
     <>
-      <StateChallenge />
+      <Lifecycle />
     </>
   );
 }

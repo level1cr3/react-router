@@ -1,0 +1,31 @@
+> Every component in react has a lifecycle that we can tap into.
+
+mount => update => unmount
+
+> 1st an element is initialized and mounted into a component tree.                                   (created)
+> 2nd it's internal data might change which will cause the component to update or re-render.         (state changes)
+> 3rd component might be destroyed or unmounted from the component tree.                             (removed)
+
+
+> When using the class base component in react there are number of methods to tap into lifecycle.
+1. componentDidMount()
+2. componentDidUpdate()
+3. componentWillUnmount()
+
+ex: we might listen real time stream of data from database when it is initialized and unsubscribe from that stream when it is destroyed.
+
+
+
+> Functional component don't have access to these methods.
+> Instead everything is managed from a single hook called useEffect() 
+> When we run code in response to lifecycle event. It's considered a side-effect
+> useEffect() hook is a single API to manage the 3 different lifecycle event of mount, update and unmount.
+> It takes function as it's first argument. that is the code you want to run.
+> 2nd argument is the array. That determines when that function should run.
+> Array contains any data dependencies (run function when data changes). 
+> Like data you might describe in useState(); and will run whenever that data changes.
+
+> If array is empty it will run when the component is first initialized. which is equivalent to componentDidMount()
+> If we add dependencies to array. then function will run whenever that data changes. which is equivalent to componentDidUpdate()
+> normally there is no return value to the function in useEffect(). However if we return another function that function will run when component is destroyed.
+> that allows us to implement tear-down logic when the component is unmounted.
