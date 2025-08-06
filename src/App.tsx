@@ -1,10 +1,10 @@
 import "./App.css";
-import Lifecycle from "./Fundamental/Lifecycle";
+import Countdown from "./Fundamental/LifeCycle and effect/Countdown";
 
 function App() {
   return (
     <>
-      <Lifecycle />
+      <Countdown hour={1} minute={45} second={10} />
     </>
   );
 }
