@@ -1,10 +1,10 @@
 import "./App.css";
-import Countdown from "./Fundamental/LifeCycle and effect/Countdown";
+import Hover from "./Fundamental/motion animations/Hover";
 
 function App() {
   return (
     <>
-      <Countdown hour={1} minute={45} second={10} />
+      <Hover />
     </>
   );
 }
