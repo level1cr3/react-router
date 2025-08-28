@@ -10,6 +10,7 @@ import { rootAction } from "./routes/rootAction";
 import EditContact, { editAction } from "./routes/EditContact";
 import Destroy, { destroyAction } from "./routes/Destroy";
 import Index from "./routes/Index";
+import Router from "./routes/Router";
 
 const router = createBrowserRouter([
   {
@@ -58,6 +59,6 @@ const router = createBrowserRouter([
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
-    <RouterProvider router={router} />
+    <RouterProvider router={Router} />
   </StrictMode>
 );
